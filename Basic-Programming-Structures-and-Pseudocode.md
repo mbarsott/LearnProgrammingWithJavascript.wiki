@@ -9,7 +9,7 @@ There are three categories of Structured English elements:
 ```set balance to 0```    
 ```read email address```
 
-2. Conditional blocks, indicated by keywords like "if", "then", "else", "end if", "switch", "case", etc.:
+2. Conditional blocks, indicated by keywords like "if", "then", "else", "end if", etc.:
 ```
 if balance < -1000  
 then  
@@ -19,9 +19,16 @@ else
 end if
 ```  
  
-3. Repetition blocks, indicated by keywords like "while", "do", "until", "for", "for each", etc.:  
+3. Repetition blocks, indicated by keywords like "while", "do", "until", etc.:  
 ```
-for each customer
+while there are unprocessed customers do
+   get next customer
    print customer checking account statement
-end for
+end while
+```
+We will look into each of the Structured English keywords when we learn their Javascript equivalent. One important thing to notice here is that in Structured English you are not bound by strict rules. You can adapt the style of your pseudocode as you gain more experience and you target it to a specific language. For example, you learned that in order to print in Javascript you can use `console.log()`. If you and the people you are communicating to understand it, you can perfectly use `console log name` instead of `print name` in your pseudocode. Also, as you learn new language conditional or repetition blocks, feel free to use them in your Structured English pseudocode. For example, if you learn about a `for each` repetition statement in your target computer language, and it feels clear what it means, you could replace the last block above by  
+```
+for each get next customer
+   print customer checking account statement
+end for each
 ```
