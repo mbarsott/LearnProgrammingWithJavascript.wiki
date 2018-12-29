@@ -40,6 +40,7 @@ function print customer checking account statement (customer)
    get customer data for statement header
    print statement header
    get customer transactions for the last month
+   order transactions in ascending transaction date order
    get customer balance before last month
    for each transaction in customer transactions
       calculate new balance
