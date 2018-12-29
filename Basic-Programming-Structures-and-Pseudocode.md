@@ -13,7 +13,7 @@ There are only three categories of Structured English elements:
 ```
 if balance < -1000  
 then  
-   block customer checking account
+   freeze customer checking account
 else 
    execute checking account transaction
 end if
