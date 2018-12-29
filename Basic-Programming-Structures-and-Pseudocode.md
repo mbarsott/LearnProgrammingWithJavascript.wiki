@@ -26,9 +26,26 @@ while there are unprocessed customers do
    print customer checking account statement
 end while
 ```
-We will look into each of the Structured English keywords when we learn their Javascript equivalent. One important thing to notice here is that in Structured English you are not bound by strict rules. You can adapt the style of your pseudocode as you gain more experience and you target it to a specific language. For example, you learned that in order to print in Javascript you can use `console.log()`. If you and the people you are communicating to understand it, you can perfectly use `console log name` instead of `print name` in your pseudocode. Also, as you learn new language conditional or repetition blocks, feel free to use them in your Structured English pseudocode. For example, if you learn about a `for each` repetition statement in your target computer language, and it feels clear what it means, you could replace the last block above by  
+
+We will look into each of the Structured English keywords when we learn their Javascript equivalents. One important thing to notice here is that in Structured English you are not bound by strict rules. You can adapt the style of your pseudocode as you gain more experience and you target it to a specific language. For example, you learned that in order to print in Javascript you can use `console.log()`. If you, and the people you are communicating to, understand it, you can perfectly use `console log name` instead of `print name` in your pseudocode. Also, as you learn new language conditional or repetition blocks, feel free to use them in your Structured English pseudocode. For example, if you learn about a `for each` repetition statement in your target computer language, and it feels clear what it means, you could replace the last block above by  
 ```
-for each get next customer
+for each customer in get next customer
    print customer checking account statement
 end for each
 ```
+
+Another important thing is that you can refine and detail the operations statements to the point they can be easily implemented in a computer language. For example, the `print customer checking account statement` above, can be something very complicated, and you may need another algorithm to define just that. So that statement, in reality, is the execution of another algorithm, or, as in many computer languages, the execution of a separate "function". For example:
+```
+function print customer checking account statement (customer)
+   get customer data for statement header
+   print statement header
+   get customer transactions for the last month
+   get customer balance before last month
+   for each transaction in customer transactions
+      calculate new balance
+      print transaction line and new balance
+   end for each
+   print statement footer
+end function
+```
+And then, of course you can refine and detail statements further and further in new functions. Also notice that inside blocks, no matter if conditional, repetition, of function blocks, the code inside the block is indented, so you can easily see what is inside and what is outside of that block.
