@@ -2,7 +2,7 @@ There are many types of algorithms, and many ways to develop and describe them. 
 
 While you gain experience, and for bigger or complex problems, it is very common to write down a pseudocode version of the algorithm before trying to write it down directly in a computer language. It helps to keep your ideas clear and break down the problem in smaller and simpler chunks, without having to deal with details and particularities of a specific formal computer language. Some people prefer using diagrams, like flowcharts, but for the description of algorithms, and for the purpose of this course, we will be using Structured English, because I can write it directly in my IDE as comments, and when I am satisfied with the overall solution, I can include the actual code by replacing or adding to the comments I have already written.
 
-There are three categories of Structured English elements:
+There are only three categories of Structured English elements:
 1. Operation statements are written as English imperative phrases and executed from top down:  
 
 ```print name```    
