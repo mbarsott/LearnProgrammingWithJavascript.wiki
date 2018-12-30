@@ -4,7 +4,7 @@ This git repository contains a course that teaches the basics of algorithms and 
 
 You can clone this entire repository and follow along the course by starting with this `read me` file and following the links and instructions on it and linked files.
 ## Course Outline
-1. [What Is Computer Programming](https://github.com/mbarsott/LearnProgrammingWithJavascript/blob/master/01_WhatIsComputerProgramming.md#what-is-computer-programming) [](https://www.khanacademy.org/computing/computer-programming/programming/intro-to-programming/v/programming-intro)
+1. [What is Computer Programming](What-is-Computer-Programming) [](https://www.khanacademy.org/computing/computer-programming/programming/intro-to-programming/v/programming-intro)
 2. [Why Javascript](https://github.com/mbarsott/LearnProgrammingWithJavascript/blob/master/02_WhyJavaScript.md#why-javascript) [](https://app.pluralsight.com/library/courses/javascript-getting-started/table-of-contents)
 3. [Execution and Development Environments](https://github.com/mbarsott/LearnProgrammingWithJavascript/blob/master/03_ExecutionAndDevelopmentEnvironments.md#execution-and-development-environments) [](https://app.pluralsight.com/library/courses/learning-programming-javascript/table-of-contents)  
      3.1. [Node.js](https://github.com/mbarsott/LearnProgrammingWithJavascript/blob/master/03_ExecutionAndDevelopmentEnvironments.md#nodejs) [](https://app.pluralsight.com/library/courses/learning-programming-javascript/table-of-contents)  
