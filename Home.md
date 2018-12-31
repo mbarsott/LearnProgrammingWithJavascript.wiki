@@ -8,7 +8,7 @@ You can clone this entire repository and follow along the course by starting wit
 2. [Why Javascript?](Why-Javascript%3F) [](https://app.pluralsight.com/library/courses/javascript-getting-started/table-of-contents)
 3. [Execution and Development Environments](Execution-and-Development-Environments) [](https://app.pluralsight.com/library/courses/learning-programming-javascript/table-of-contents)  
      3.1. [Node.js](Execution-and-Development-Environments#nodejs) [](https://app.pluralsight.com/library/courses/learning-programming-javascript/table-of-contents)  
-     3.2. [Plunker](https://github.com/mbarsott/LearnProgrammingWithJavascript/blob/master/03_ExecutionAndDevelopmentEnvironments.md#plunker) [](https://app.pluralsight.com/library/courses/javascript-getting-started/table-of-contents)  
+     3.2. [Plunker](Execution-and-Development-Environments#plunker) [](https://app.pluralsight.com/library/courses/javascript-getting-started/table-of-contents)  
 4. [Basic Programming Structures and Pseudocode](Basic-Programming-Structures-and-Pseudocode) [](https://courses.edx.org/courses/course-v1:HarvardX+CS50+X/course/)
 5. Code Comments [](https://app.pluralsight.com/library/courses/learning-programming-javascript/table-of-contents)
 6. IO and Hello World [](https://www.hackerrank.com/challenges/30-hello-world/tutorial)
