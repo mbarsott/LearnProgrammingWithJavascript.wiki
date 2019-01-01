@@ -16,8 +16,8 @@ console.log("this is a string") // prints the literal string "this is a string" 
 console.log('4321') // prints the literal string "4321" (without the quotes) on the console
 ```
 
-One last thing to remember, when you write Javascript code: **JAVASCRIPT IS CASE SENSISTIVE!** What does it mean? It means that upper and lower case make a difference, so while `console.log('Hi')` works perfectly, `Console.log('Hi')` will cause and error because Javascript does not recognize `Console` with uppercase `C`. `console.Log('Hi')` would also cause an error for the same reason.
+One last thing to remember, when you write Javascript code: **JAVASCRIPT IS CASE SENSISTIVE!** What does it mean? It means that upper and lower case make a difference, so while `console.log('Hi')` works perfectly, `Console.log('Hi')` will cause and error because Javascript does not recognize `Console` with uppercase `C`. `console.Log('Hi')` would also cause an error for the same reason (there is no `Log` with capital `L`).
 
 ## Hello World
 
-One famous tradition in learning computer programs i
+One famous tradition in learning computer languages is creating your first program to write the text "Hello World!" on the screen. I guess that if you have gone this far in this course you have all the knowledge you need to to that, so you are ready to do your first exercise, that you will find in the `ex01` folder, under `Exercises`: create your Hello World program and run it in Node.js.
