@@ -12,7 +12,7 @@ You can clone this entire repository and follow along the course by starting wit
      3.3. [Integrated Development Environment](Execution-and-Development-Environments#integrated-development-environment)
 4. [Basic Programming Structures and Pseudocode](Basic-Programming-Structures-and-Pseudocode) [](https://courses.edx.org/courses/course-v1:HarvardX+CS50+X/course/)
 5. [Code Comments](Code-Comments) [](https://app.pluralsight.com/library/courses/learning-programming-javascript/table-of-contents)
-6. IO and Hello World [](https://www.hackerrank.com/challenges/30-hello-world/tutorial)
+6. [IO and Hello World](IO-and-Hello-World) [](https://www.hackerrank.com/challenges/30-hello-world/tutorial)
 7. Functions [](https://app.pluralsight.com/library/courses/javascript-getting-started/table-of-contents)
 8. Expressions and Statements [](https://app.pluralsight.com/library/courses/javascript-programming-basics/table-of-contents)
 9. Variables [](https://app.pluralsight.com/library/courses/javascript-getting-started/table-of-contents)
