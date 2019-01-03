@@ -40,7 +40,7 @@ Functions, on the other hand, need to be called in order to be executed. You hav
 printWithDateAndTime();
 ```
 
-So, for example if you load the following program in node.js (or Plunker), nothing will happen, because it is just a function definition, and the function is never executed:
+So, for example, if you load the following program in node.js (or Plunker), nothing will happen, because it is just a function definition, and the function is never executed:
 
 ```
 function printWithDateAndTime() {
