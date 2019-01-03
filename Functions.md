@@ -6,10 +6,12 @@ A sequence of computer program instructions to perform a specific task, packaged
 
 To create functions in Javascript you have to write the keyword `function` followed by one or more spaces, the name of your function, a list of parameters between parenthesis, and your code between curly braces. For example, let's say you frequently want to write the current date and time to your console, so you know when the output was generated. You could write a function like this one:
 
-```function printWithDateAndTime() {
+```
+function printWithDateAndTime() {
    var now = new Date();
    console.log(now);
-}```
+}
+```
 
 Woah, too much information! Ok, let's break it down and talk a little about coding in Javascript in general.
 
@@ -21,10 +23,12 @@ Third, you can create your own names for some Javascript elements. In the exampl
 
 Fourth, there are some paired symbols, like parethesis `( )` and curly braces `{ }`. These pairs are used to contain lists of other elements. For example we will learn that parenthesis can contain a list of parameters to a function, and curly braces can contain a list of Javascript code statements. Curly braces containing Javascript code is very important, and we call it a code block. In the example above you have the following code block:
 
-```{
+```
+{
    var now = new Date();
    console.log(now);
-}```
+}
+```
 
 Fifth, you may have notices a semicolon after each Javascript statement. It serves to inform the computer that the statement ended. It is like a period in English sentences. You could even put two statements in the same line if you use the semicolon at the end of each one, but your code will be a lot more readable if you write one statement per line, so it is considered a best practice.
 
@@ -32,18 +36,23 @@ Most of the very popular computer languages require that you have all your code 
 
 Functions, on the other hand, need to be called in order to be executed. You have seen that in order to define a function you use the keyword `function` followed by the function name. Javascript will not execute the statements defined in the function unless you execute the function. In order to execute, or call, the function, in any other part of the program, you just write the function name, followed by parenthesis and the list of arguments you want to pass to the function parameters (we will talk about parameters and arguments ahead). If there are no arguments, you just use the parenthesis. So, for example, to call the function we defined above, we would write the following statement:
 
-```printWithDateAndTime();```
+```
+printWithDateAndTime();
+```
 
 So, for example if you load the following program in node.js (or Plunker), nothing will happen, because it is just a function definition, and the function is never executed:
 
-```function printWithDateAndTime() {
+```
+function printWithDateAndTime() {
    var now = new Date();
    console.log(now);
-}```
+}
+```
 
 But if you load the following program, it will print the current date and time (using London, or GMT time), because not only the function is defined in the program, but it is also executed right after its definition:
 
-```function printWithDateAndTime() {
+```
+function printWithDateAndTime() {
    var now = new Date();
    console.log(now);
 }
