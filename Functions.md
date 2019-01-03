@@ -28,6 +28,29 @@ Fourth, there are some paired symbols, like parethesis `( )` and curly braces `{
 
 Fifth, you may have notices a semicolon after each Javascript statement. It serves to inform the computer that the statement ended. It is like a period in English sentences. You could even put two statements in the same line if you use the semicolon at the end of each one, but your code will be a lot more readable if you write one statement per line, so it is considered a best practice.
 
+Most of the very popular computer languages require that you have all your code separated in subroutines, or functions, and have a way to identify which one is the very first that should be executed, or the program "entry point". Javascript is a little unconventional in the sense that there is no specific entry point in a java program. If you load a Javascript program in an execution environment, like node.js, or a web page, the execution environment will go top to bottom, trying to execute everything it finds that can be executed. That is why our very first program Hello World, was just a console.log statement in a text file. As soon as node.js found the statement, it executed it.
 
+Functions, on the other hand, need to be called in order to be executed. You have seen that in order to define a function you use the keyword `function` followed by the function name. Javascript will not execute the statements defined in the function unless you execute the function. In order to execute, or call, the function, in any other part of the program, you just write the function name, followed by parenthesis and the list of arguments you want to pass to the function parameters (we will talk about parameters and arguments ahead). If there are no arguments, you just use the parenthesis. So, for example, to call the function we defined above, we would write the following statement:
+
+```printWithDateAndTime();```
+
+So, for example if you load the following program in node.js (or Plunker), nothing will happen, because it is just a function definition, and the function is never executed:
+
+```function printWithDateAndTime() {
+   var now = new Date();
+   console.log(now);
+}```
+
+But if you load the following program, it will print the current date and time (using London, or GMT time), because not only the function is defined in the program, but it is also executed right after its definition:
+
+```function printWithDateAndTime() {
+   var now = new Date();
+   console.log(now);
+}
+
+printWithDateAndTime();
+```
+
+Well I guess you now have the knowledge needed to try the second exercise, under the `Exercises/ex02` folder.
 
  
