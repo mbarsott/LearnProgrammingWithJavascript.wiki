@@ -11,3 +11,5 @@
 [Code Comments](Code-Comments)
 
 [IO and Hello World](IO-and-Hello-World)
+
+[Functions](Functions)
